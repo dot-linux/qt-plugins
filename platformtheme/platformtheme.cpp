@@ -55,11 +55,8 @@ PlatformTheme::PlatformTheme()
     connect(m_hints, &HintsSettings::systemFontPointSizeChanged, this,
             &PlatformTheme::onFontChanged);
     connect(m_hints, &HintsSettings::iconThemeChanged, this, &PlatformTheme::onIconThemeChanged);
-    connect(m_hints, &HintsSettings::cursorThemeChanged, this, [] {
-        for (auto *window : qGuiApp->allWindows()) {
-            QWindowSystemInterface::handleThemeChange(window);
-        }
-    });
+    // Without a window it tells every window; Qt 6.12 removed the per-window overload.
+    connect(m_hints, &HintsSettings::cursorThemeChanged, this, [] { QWindowSystemInterface::handleThemeChange(); });
     connect(m_hints, &HintsSettings::darkModeChanged, this, [] {
         QWindowSystemInterface::handleThemeChange();
     });
