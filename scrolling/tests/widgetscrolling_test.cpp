@@ -11,8 +11,8 @@
 #include <QTest>
 #include <QWheelEvent>
 
-using Cutefish::Scroller;
-using Cutefish::WidgetScrolling;
+using Dot::Scroller;
+using Dot::WidgetScrolling;
 
 static qreal now = 0;
 

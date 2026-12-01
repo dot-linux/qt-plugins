@@ -1,8 +1,8 @@
 // SPDX-FileCopyrightText: 2026 Reion Wong <reionwong@gmail.com>
 // SPDX-License-Identifier: BSD-3-Clause
 
-#ifndef CUTEFISH_SCROLLER_H
-#define CUTEFISH_SCROLLER_H
+#ifndef DOT_SCROLLER_H
+#define DOT_SCROLLER_H
 
 #include <QList>
 #include <QObject>
@@ -13,7 +13,7 @@
 class QWheelEvent;
 class QWindow;
 
-namespace Cutefish {
+namespace Dot {
 
 class ScrollFrames;
 
@@ -140,6 +140,6 @@ private:
     friend class ScrollFrames;
 };
 
-} // namespace Cutefish
+} // namespace Dot
 
-#endif // CUTEFISH_SCROLLER_H
+#endif // DOT_SCROLLER_H

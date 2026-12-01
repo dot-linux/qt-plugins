@@ -6,7 +6,7 @@
 
 #include <QObject>
 
-// Gives every scroll view of the application the touchpad scrolling of FishUI.
+// Gives every scroll view of the application the touchpad scrolling of DotUI.
 // The Qt Quick part is loaded when a Qt Quick window first gets a wheel event,
 // so widget applications never load Qt Quick.
 class TouchpadScrolling : public QObject

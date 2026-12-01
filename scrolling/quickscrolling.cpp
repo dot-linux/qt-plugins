@@ -11,7 +11,7 @@
 
 #include <utility>
 
-namespace Cutefish {
+namespace Dot {
 
 class QuickScrollingSingleton
 {
@@ -165,9 +165,9 @@ bool QuickScrolling::scrollAutomatically(QQuickFlickable *flickable, QWheelEvent
     return true;
 }
 
-} // namespace Cutefish
+} // namespace Dot
 
-void cutefish_scrolling_quick_set_automatic()
+void dot_scrolling_quick_set_automatic()
 {
-    Cutefish::QuickScrolling::self()->setAutomatic(true);
+    Dot::QuickScrolling::self()->setAutomatic(true);
 }
